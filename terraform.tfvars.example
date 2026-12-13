@@ -1,1 +1,5 @@
-1
+proxmox_endpoint  = "https://*.*.*.*"
+proxmox_api_token = "terraform@pve!mytoken=00000000-0000-0000-0000-000000000000"
+node_name         = "pve"
+template_id       = 9000
+ssh_public_key    = "ssh-ed25519 ..."
