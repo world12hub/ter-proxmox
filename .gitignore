@@ -10,7 +10,7 @@ crash.*.log
 
 # Файлы с реальными секретами и переменными
 *.tfvars
-!*.tfvars.example
+*.tfvars.example
 override.tf
 override.tf.json
 *_override.tf
