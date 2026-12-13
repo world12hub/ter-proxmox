@@ -1,0 +1,25 @@
+# Локальные файлы и плагины Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Файлы состояния Terraform (содержат чувствительные метаданные!)
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Файлы с реальными секретами и переменными
+*.tfvars
+!*.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Локальные конфиги и временные файлы
+.terraformrc
+terraform.rc
+*.pem
+*.key
+id_ed25519*
+.DS_Store
