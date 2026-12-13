@@ -6,7 +6,7 @@ variable "proxmox_endpoint" {
 variable "proxmox_api_token" {
   description = "API-токен формата user@realm!tokenid=secret"
   type        = string
-  sensitive   = true # Terraform скроет значение этого поля в логах вывода plan/apply
+  sensitive   = true
 }
 
 variable "node_name" {
